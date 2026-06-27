@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>kanban</h1>
+    <div class="board">
+      <div class="column" data-status="idea">
+        <div class="column-header">
+          <h2>Idea</h2>
+          <span class="count">0</span>
+        </div>
+        <form class="card-form">
+          <input type="text" placeholder="Add an idea..." autocomplete="off" required>
+          <button type="submit">+</button>
+        </form>
+        <ul class="card-list"></ul>
+      </div>
+
+      <div class="column" data-status="in-progress">
+        <div class="column-header">
+          <h2>In Progress</h2>
+          <span class="count">0</span>
+        </div>
+        <form class="card-form">
+          <input type="text" placeholder="Add a task..." autocomplete="off" required>
+          <button type="submit">+</button>
+        </form>
+        <ul class="card-list"></ul>
+      </div>
+
+      <div class="column" data-status="done">
+        <div class="column-header">
+          <h2>Done</h2>
+          <span class="count">0</span>
+        </div>
+        <form class="card-form">
+          <input type="text" placeholder="Completed task..." autocomplete="off" required>
+          <button type="submit">+</button>
+        </form>
+        <ul class="card-list"></ul>
+        <div class="column-footer">
+          <button id="clear-done">Clear done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
